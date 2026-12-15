@@ -1,0 +1,9 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "graphs": {
+    "help_desk": "./help_desk.py:graph"
+  },
+  "env": "../../.env"
+}
